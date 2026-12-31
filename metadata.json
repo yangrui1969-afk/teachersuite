@@ -1,0 +1,6 @@
+{
+  "name": "Teacher's Suite",
+  "description": "Comprehensive suite for educators featuring a dedicated Teacher Dashboard for assigned classes, Item Analysis, TOS & Exam Builders, student progress tracking, AI lesson plans, and an advanced Teacher Schedule Generator.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

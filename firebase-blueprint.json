@@ -1,0 +1,110 @@
+{
+  "collections": {
+    "users": {
+      "description": "User profiles and roles",
+      "documents": {
+        "{userId}": {
+          "email": "string",
+          "displayName": "string",
+          "role": "string",
+          "createdAt": "timestamp"
+        }
+      }
+    },
+    "classrooms": {
+      "description": "Shared classroom structures",
+      "documents": {
+        "{classroomId}": {
+          "name": "string",
+          "grade": "string",
+          "section": "string",
+          "teacherId": "string",
+          "students": "array",
+          "seatingLayout": "object",
+          "suspendedDays": "object",
+          "examSchedules": "array",
+          "updatedAt": "timestamp"
+        }
+      }
+    },
+    "attendance": {
+      "description": "Daily attendance records",
+      "documents": {
+        "{attendanceId}": {
+          "classroomId": "string",
+          "date": "string",
+          "records": "object",
+          "updatedAt": "timestamp"
+        }
+      }
+    },
+    "migo_state": {
+      "description": "Real-time state for the MIGO system per classroom",
+      "documents": {
+        "{classroomId}": {
+          "active": "array",
+          "queue": "array",
+          "nextTicketNumber": "number",
+          "updatedAt": "timestamp"
+        }
+      }
+    },
+    "migo_logs": {
+      "description": "Historical logs for MIGO system",
+      "documents": {
+        "{logId}": {
+          "classroomId": "string",
+          "studentId": "string",
+          "studentName": "string",
+          "gender": "string",
+          "reason": "string",
+          "timeOut": "string",
+          "timeIn": "string",
+          "duration": "string",
+          "status": "string",
+          "ticketNumber": "number",
+          "date": "string",
+          "timestamp": "timestamp"
+        }
+      }
+    },
+    "user_data": {
+      "description": "User-specific application data sync",
+      "documents": {
+        "{userId}": {
+          "classes": "array",
+          "tests": "array",
+          "schoolYears": "array",
+          "schoolYearConfigs": "array",
+          "preferences": "object",
+          "updatedAt": "timestamp",
+          "email": "string"
+        }
+      }
+    },
+    "messages": {
+      "description": "Global school-wide personnel chat messages",
+      "documents": {
+        "{messageId}": {
+          "text": "string",
+          "senderUid": "string",
+          "senderName": "string",
+          "senderRole": "string",
+          "createdAt": "timestamp"
+        }
+      }
+    },
+    "terminal_pin_logs": {
+      "description": "Logs of terminal PIN entry attempts",
+      "documents": {
+        "{logId}": {
+          "timestamp": "timestamp",
+          "status": "string",
+          "enteredPin": "string",
+          "userAgent": "string",
+          "attemptedAt": "string"
+        }
+      }
+    }
+  }
+}
